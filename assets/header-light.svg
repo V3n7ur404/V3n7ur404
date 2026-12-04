@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="t d">
+  <title id="t">V3n7ur404</title>
+  <desc id="d">Backend developer moving into cybersecurity. Two computers joined by a locked connection.</desc>
+  <style>
+    .link{stroke-dasharray:10 12;animation:flow 1.6s linear infinite}
+    @keyframes flow{to{stroke-dashoffset:-22}}
+    @media (prefers-reduced-motion:reduce){.link{animation:none}}
+  </style>
+  <rect width="1200" height="280" rx="14" fill="#EEF1FB"/>
+  <text x="64" y="136" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="88" font-weight="700" fill="#14173D" letter-spacing="-1">V3n7ur404</text>
+  <text x="68" y="190" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="#3F4577">Backend developer moving into cybersecurity.</text>
+  <g transform="translate(760 92)">
+    <rect x="0" y="0" width="84" height="62" rx="9" fill="none" stroke="#4B3FBF" stroke-width="4"/>
+    <rect x="22" y="70" width="40" height="5" rx="2.5" fill="#4B3FBF"/>
+    <rect x="12" y="12" width="40" height="5" rx="2.5" fill="#D97A00"/>
+    <rect x="12" y="24" width="28" height="5" rx="2.5" fill="#4B3FBF" opacity=".5"/>
+  </g>
+  <g transform="translate(1056 92)">
+    <rect x="0" y="0" width="84" height="62" rx="9" fill="none" stroke="#4B3FBF" stroke-width="4"/>
+    <rect x="22" y="70" width="40" height="5" rx="2.5" fill="#4B3FBF"/>
+    <rect x="12" y="12" width="40" height="5" rx="2.5" fill="#D97A00"/>
+    <rect x="12" y="24" width="28" height="5" rx="2.5" fill="#4B3FBF" opacity=".5"/>
+  </g>
+  <line class="link" x1="856" y1="123" x2="1044" y2="123" stroke="#D97A00" stroke-width="4" stroke-linecap="round"/>
+  <g transform="translate(936 99)">
+    <rect x="-6" y="-6" width="60" height="60" rx="30" fill="#EEF1FB"/>
+    <path d="M14 22v-6a10 10 0 0 1 20 0v6" fill="none" stroke="#D97A00" stroke-width="4" stroke-linecap="round"/>
+    <rect x="9" y="22" width="30" height="22" rx="5" fill="#D97A00"/>
+    <circle cx="24" cy="33" r="3.2" fill="#EEF1FB"/>
+  </g>
+</svg>
